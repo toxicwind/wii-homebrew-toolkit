@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+	<name>GAME TITLE</name>
+	<author>DEVELOPER NAME</author>
+	<version>1.0</version>
+	<release_date>2026</release_date>
+	<short_description>SHORT DESCRIPTION</short_description>
+	<long_description>LONG DESCRIPTION.
+
+The first argument is always the path to the game.
+The second is for cheats, third lets you skip the GC menu.
+
+The fourth and final argument is --mcd for per-game memory cards.
+
+The argument list order is required.
+
+When using this method to boot games, it uses built-in settings.
+Memory card emulation is enabled and expects a 2MB card.
+
+If the game path is wrong, the interface will notify you.</long_description>
+<ahb_access/>
+<arguments>
+<arg>usb:/games/Sonic Adventure 2 Battle [GSNE8P]/game.iso</arg>
+<arg>--cheats</arg>
+<arg>--noIPL</arg>
+</arguments>
+</app>

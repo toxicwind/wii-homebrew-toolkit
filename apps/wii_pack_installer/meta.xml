@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+    <name>Wii Pack Installer</name>
+    <coder>toxicwind</coder>
+    <version>1.0.0</version>
+    <release_date>20260730000000</release_date>
+    <short_description>Auto-installer for Wii Homebrew Pack</short_description>
+    <long_description>This app installs the complete Wii Homebrew Repair Pack.
+
+Included Apps:
+- USB Loader GX v3.0 r1282
+- WiiFlow v5.6.2
+- Priiloader v0.10.0
+- Nintendont (Better-Nintendont v2)
+- CleanRip v2.4
+- WiiMC v1.3.4
+- ftpii
+- d2x-cios-installer
+- Homebrew Browser
+- LibreShop
+- WiiModLite
+
+Also includes BootMii real files.
+
+Usage: Run this app once to install all apps to your SD card.
+Requires: SD card with apps/ and bootmii/ folders.</long_description>
+    <ahb_access/>
+    <no_ios_reload/>
+</app>
